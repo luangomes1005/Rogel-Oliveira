@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clínica Rogel Oliveira — Estética & Rejuvenescimento</title>
+    <meta name="description"
+        content="Tratamentos estéticos de alta complexidade com tecnologia de ponta e resultados duradouros. Agende sua consulta." />
+
+    <!-- Google Fonts: Cormorant Garamond (serifada elegante) + Jost (sans-serif clean) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@200;300;400;500&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ============================================================
+       NAVEGAÇÃO
+  ============================================================ -->
+    <header class="nav" role="banner">
+        <div class="nav__container">
+            <!-- LOGO: Substitua o src abaixo pelo caminho real da logo -->
+            <!-- Arquivo sugerido: assets/logo-rogel-oliveira.png -->
+            <a href="#inicio" class="nav__logo" aria-label="Clínica Rogel Oliveira - Página inicial">
+                <img src="logo.png" alt="Clínica Rogel Oliveira" class="nav__logo-img" width="180" height="60"
+                    loading="eager" />
+                <!-- FALLBACK TEXTO (remova quando tiver a logo em PNG) -->
+                <span class="nav__logo-text" aria-hidden="true">Clínica Rogel Oliveira</span>
+            </a>
+
+            <nav aria-label="Navegação principal">
+                <ul class="nav__links" role="list">
+                    <li><a href="#tratamentos" class="nav__link">Tratamentos</a></li>
+                    <li><a href="#doutora" class="nav__link">A Dra.</a></li>
+                    <li><a href="#diferenciais" class="nav__link">Diferenciais</a></li>
+                    <li><a href="#localizacao" class="nav__link">Localização</a></li>
+                    <li>
+                        <a href="https://wa.me/5511918322866?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta." class="nav__cta" aria-label="Agendar consulta">
+                            Agendar Consulta
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Menu hambúrguer mobile -->
+            <button class="nav__hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+
+        <!-- Menu mobile -->
+        <div class="nav__mobile" id="mobile-menu" role="dialog" aria-label="Menu de navegação">
+            <ul role="list">
+                <li><a href="#tratamentos">Tratamentos</a></li>
+                <li><a href="#doutora">A Dra.</a></li>
+                <li><a href="#diferenciais">Diferenciais</a></li>
+                <li><a href="#localizacao">Localização</a></li>
+                <li><a href="https://wa.me/5511918322866?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta." class="nav__cta">Agendar Consulta</a></li>
+            </ul>
+        </div>
+    </header>
+
+
+    <!-- ============================================================
+       SEÇÃO 1: HERO
+  ============================================================ -->
+    <section class="hero" id="inicio" aria-label="Apresentação principal">
+        <div class="hero__bg-pattern" aria-hidden="true"></div>
+
+        <div class="hero__container">
+            <div class="hero__content">
+                <!-- Eyebrow label -->
+                <span class="hero__eyebrow reveal-up">Estética & Rejuvenescimento</span>
+
+                <h1 class="hero__title reveal-up">
+                    Sua beleza<br />
+                    em perfeita<br />
+                    <em>Harmonia</em>.
+                </h1>
+
+                <p class="hero__subtitle reveal-up">
+                    Tratamentos estéticos de alta complexidade, com ciência de ponta e um
+                    olhar artístico único — para resultados naturais e duradouros.
+                </p>
+
+                <div class="hero__actions reveal-up">
+                    <a href="https://wa.me/5511918322866?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta." class="btn btn--primary" id="agendar">
+                        <span>Agendar Minha Consulta</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                    <a href="#tratamentos" class="btn btn--ghost">
+                        Conhecer Tratamentos
+                    </a>
+                </div>
+
+                <!-- Credenciais flutuantes -->
+                <div class="hero__badges reveal-up" aria-label="Credenciais da clínica">
+                    <div class="badge">
+                        <span class="badge__number">+1.500</span>
+                        <span class="badge__label">Procedimentos</span>
+                    </div>  
+                    <div class="badge__divider" aria-hidden="true"></div>
+                    <div class="badge">
+                        <span class="badge__number">6+</span>
+                        <span class="badge__label">Anos de Excelência</span>
+                    </div>
+                    <div class="badge__divider" aria-hidden="true"></div>
+                    <div class="badge">
+                        <span class="badge__number">100%</span>
+                        <span class="badge__label">Satisfação Garantida</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Imagem hero com moldura decorativa -->
+            <div class="hero__visual reveal-up" aria-hidden="false">
+                <!--
+          IMAGEM HERO — SUBSTITUIR:
+          Arquivo sugerido: assets/hero-doutora.jpg
+          Dimensões ideais: 600x750px | Foto da doutora ou ambiente da clínica
+        -->
+                <div class="hero__img-frame">
+                    <img src="clinica.jpg" alt="Dra. Rogel Oliveira, especialista em estética avançada"
+                        class="hero__img" width="540" height="680" loading="eager" />
+                    <!-- Ornamento dourado decorativo -->
+                    <div class="hero__img-ornament" aria-hidden="true"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="hero__scroll" aria-hidden="true">
+            <span class="hero__scroll-line"></span>
+        </div>
+    </section>
+
+
+    <!-- ============================================================
+       SEÇÃO 2: INTRODUÇÃO INSTITUCIONAL
+  ============================================================ -->
+    <section class="intro" aria-labelledby="intro-heading">
+        <div class="intro__container">
+            <div class="intro__ornament reveal-up" aria-hidden="true">✦</div>
+
+            <h2 class="intro__title reveal-up" id="intro-heading">
+                Por Que Cuidar da Sua Pele<br />
+                <em>com a Clínica Rogel Oliveira?</em>
+            </h2>
+
+            <p class="intro__text reveal-up">
+                Cuidar da pele vai além da estética — é um ato profundo de autoconhecimento
+                e bem-estar. Na Clínica Rogel Oliveira, cada consulta começa com escuta ativa
+                e termina com um plano personalizado, construído sob medida para a sua história,
+                a sua pele e o seu ritmo de vida.
+            </p>
+
+            <p class="intro__text intro__text--secondary reveal-up">
+                Unimos protocolos internacionalmente reconhecidos à sensibilidade artística de
+                quem entende que beleza de verdade não é uniformidade — é autenticidade realçada
+                com técnica e cuidado.
+            </p>
+
+            <!-- Linha decorativa -->
+            <div class="intro__divider reveal-up" aria-hidden="true">
+                <span></span><span class="intro__divider-gem">◆</span><span></span>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ============================================================
+       SEÇÃO 3: NOSSOS TRATAMENTOS (CARROSSEL INFINITO + CARDS)
+  ============================================================ -->
+    <section class="treatments" id="tratamentos" aria-labelledby="treatments-heading">
+
+        <!-- Cabeçalho da seção -->
+        <div class="treatments__header">
+            <div class="treatments__header-content">
+                <span class="eyebrow reveal-up">Portfólio de Procedimentos</span>
+                <h2 class="treatments__title reveal-up" id="treatments-heading">
+                    Nossos<br /><strong>Tratamentos</strong>
+                </h2>
+                <p class="treatments__subtitle reveal-up">
+                    Descubra protocolos exclusivos desenvolvidos para revelar sua versão mais radiante.
+                </p>
+                <a href="https://wa.me/5511918322866?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta." class="btn btn--primary reveal-up">Agendar Sua Consulta</a>
+            </div>
+        </div>
+
+        <!-- =========================================================
+         CARROSSEL INFINITO — CSS MARQUEE PURO (60 FPS)
+         Técnica: duplicamos o .track para criar o loop seamless.
+         A animação desloca o elemento em -50% (a largura de 1 cópia)
+         retornando ao ponto inicial de forma invisível.
+    ========================================================= -->
+        <div class="carousel" aria-label="Galeria de tratamentos" role="region">
+            <div class="carousel__track" aria-hidden="true">
+                <!-- BLOCO ORIGINAL -->
+                <!--
+          IMAGENS DO CARROSSEL — SUBSTITUIR CADA src:
+          Dimensões ideais: 380x280px | Fotos dos procedimentos ou ambiente
+        -->
+                <div class="carousel__item">
+                    <!-- Arquivo: assets/tratamento-botox.jpg -->
+                    <img src="harmonizaçãofacial.jpg" alt="Harmonização Facial" loading="lazy" width="380"
+                        height="280" />
+                    <span class="carousel__item-label">Harmonização Facial</span>
+                </div>
+                <div class="carousel__item">
+                    <!-- Arquivo: assets/tratamento-fios-pdo.jpg -->
+                    <img src="preenchimentolabial.png" alt="Preenchimento Labial" loading="lazy" width="380"
+                        height="280" />
+                    <span class="carousel__item-label">Preenchimento Labial</span>
+                </div>
+                <div class="carousel__item">
+                    <!-- Arquivo: assets/tratamento-microagulhamento.jpg -->
+                    <img src="rinomodelação.jpg" alt="Rinomodelação" loading="lazy" width="380" height="280" />
+                    <span class="carousel__item-label">Rinomodelação</span>
+                </div>
+                <div class="carousel__item">
+                    <!-- Arquivo: assets/tratamento-peeling.jpg -->
+                    <img src="bumbumnanuca.jpg" alt="Bumbum Na Nuca" loading="lazy" width="380" height="280" />
+                    <span class="carousel__item-label">Bumbum Na Nuca</span>
+                </div>
+
+                <!-- BLOCO DUPLICADO — necessário para loop seamless perfeito -->
+                <div class="carousel__item" aria-hidden="true">
+                    <img src="harmonizaçãofacial.jpg" alt="" loading="lazy" width="380" height="280" />
+                    <span class="carousel__item-label">Harmonização Facial</span>
+                </div>
+                <div class="carousel__item" aria-hidden="true">
+                    <img src="preenchimentolabial.png" alt="" loading="lazy" width="380" height="280" />
+                    <span class="carousel__item-label">Preenchimento Labial</span>
+                </div>
+                <div class="carousel__item" aria-hidden="true">
+                    <img src="rinomodelação.jpg" alt="" loading="lazy" width="380" height="280" />
+                    <span class="carousel__item-label">Rinomodelação</span>
+                </div>
+                <div class="carousel__item" aria-hidden="true">
+                    <img src="bumbumnanuca.jpg" alt="" loading="lazy" width="380" height="280" />
+                    <span class="carousel__item-label">Bumbum Na Nuca</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cards de Tratamentos Disponíveis -->
+        <div class="treatments__cards-section">
+            <div class="treatments__cards-header reveal-up">
+                <span class="eyebrow">Nossos Protocolos</span>
+                <h3>Tratamentos <strong>Disponíveis</strong></h3>
+            </div>
+
+            <div class="treatments__grid" role="list">
+
+                <!-- Card 1: Harmonização Facial -->
+                <article class="treatment-card reveal-up" role="listitem">
+                    <div class="treatment-card__icon" aria-hidden="true">
+                        <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="1.2" />
+                            <path d="M16 10v6l4 2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h4 class="treatment-card__title">Harmonização<br />Facial</h4>
+                    <p class="treatment-card__desc">
+                        Realça a beleza do rosto com equilíbrio e proporção. Resultados naturais que valorizam seus
+                        traços e preservam sua identidade única.
+                    </p>
+                    <a href="https://wa.me/5511918322866?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20Harmonização%20Facial." class="treatment-card__link" aria-label="Saber mais sobre Harmonização Facial">
+                        Saber mais <span aria-hidden="true">→</span>
+                    </a>
+                </article>
+
+                <!-- Card 2: Preenchimento Labial -->
+                <article class="treatment-card reveal-up" role="listitem">
+                    <div class="treatment-card__icon" aria-hidden="true">
+                        <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M8 24C12 16 20 12 24 8" stroke="currentColor" stroke-width="1.2"
+                                stroke-linecap="round" />
+                            <path d="M14 24C16 20 20 16 24 14" stroke="currentColor" stroke-width="1.2"
+                                stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h4 class="treatment-card__title">Preenchimento Labial</h4>
+                    <p class="treatment-card__desc">
+                        Realça o contorno e proporciona mais volume aos lábios com harmonia e delicadeza. Resultados
+                        naturais que valorizam sua beleza única.
+                    </p>
+                    <a href="https://wa.me/5511918322866?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20Preenchimento%20Labial." class="treatment-card__link" aria-label="Saber mais sobre Preenchimento Labial">
+                        Saber mais <span aria-hidden="true">→</span>
+                    </a>
+                </article>
+
+                <!-- Card 3: Rinomodelação -->
+                <article class="treatment-card reveal-up" role="listitem">
+                    <div class="treatment-card__icon" aria-hidden="true">
+                        <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="10" y="6" width="4" height="20" rx="2" stroke="currentColor" stroke-width="1.2" />
+                            <rect x="18" y="10" width="4" height="16" rx="2" stroke="currentColor" stroke-width="1.2" />
+                        </svg>
+                    </div>
+                    <h4 class="treatment-card__title">Rinomodelação</h4>
+                    <p class="treatment-card__desc">
+                        Corrige pequenas imperfeições e harmoniza o perfil do nariz sem cirurgia. Resultados naturais
+                        que equilibram seus traços faciais.
+                    </p>
+                    <a href="https://wa.me/5511918322866?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20Rinomodelação." class="treatment-card__link" aria-label="Saber mais sobre Rinomodelação">
+                        Saber mais <span aria-hidden="true">→</span>
+                    </a>
+                </article>
+
+                <!-- Card 4: Bumbum na Nuca -->
+                <article class="treatment-card reveal-up" role="listitem">
+                    <div class="treatment-card__icon" aria-hidden="true">
+                        <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="16" cy="16" r="8" stroke="currentColor" stroke-width="1.2" />
+                            <path d="M16 8C18 12 18 20 16 24" stroke="currentColor" stroke-width="1.2"
+                                stroke-linecap="round" />
+                            <path d="M8 16C12 14 20 14 24 16" stroke="currentColor" stroke-width="1.2"
+                                stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h4 class="treatment-card__title">Bumbum na Nuca</h4>
+                    <p class="treatment-card__desc">
+                        Melhora o contorno e a firmeza da região com mais definição e harmonia corporal. Resultados
+                        naturais que valorizam suas curvas.
+                    </p>
+                    <a href="https://wa.me/5511918322866?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20Bumbum%20na%20Nuca." class="treatment-card__link" aria-label="Saber mais sobre Bumbum na Nuca">
+                        Saber mais <span aria-hidden="true">→</span>
+                    </a>
+                </article>
+
+            </div><!-- /treatments__grid -->
+        </div>
+    </section>
+
+
+    <!-- ============================================================
+       SEÇÃO 4: SOBRE A DOUTORA
+  ============================================================ -->
+    <section class="about" id="doutora" aria-labelledby="about-heading">
+        <div class="about__container">
+
+            <!-- Coluna da foto -->
+            <div class="about__visual reveal-up">
+                <!--
+          FOTO DA DOUTORA — SUBSTITUIR:
+          Arquivo sugerido: assets/foto-doutora-perfil.jpg
+          Dimensões ideais: 520x650px | Foto profissional com jaleco ou beca
+          Orientação: retrato, preferencialmente com fundo neutro ou escuro
+        -->
+                <div class="about__img-wrapper">
+                    <img src="dra.jpg" alt="Dra. Rogel Oliveira, especialista em rejuvenescimento facial"
+                        class="about__img" width="520" height="650" loading="lazy" />
+                    <!-- Moldura dourada decorativa -->
+                    <div class="about__img-frame" aria-hidden="true"></div>
+                </div>
+
+                <!-- Credencial flutuante -->
+                <div class="about__credential" aria-label="Credencial profissional">
+                    <div class="about__credential-icon" aria-hidden="true">✦</div>
+                    <div>
+                        <strong>CREFITO Certificada</strong>
+                        <span>Fisioterapeuta Dermato-Funcional</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Coluna do texto -->
+            <div class="about__content reveal-up">
+                <span class="eyebrow">Conheça a Especialista</span>
+                <h2 class="about__title" id="about-heading">
+                    Conheça a<br /><em>Dra. Rogel Oliveira</em>
+                </h2>
+                <h3 class="about__subtitle">
+                    Sua Especialista em<br />Rejuvenescimento Facial
+                </h3>
+
+                <p class="about__text">
+                    Com sólida formação em fisioterapia dermato-funcional e pós-graduação
+                    especializada, a Dra. Rogel Oliveira construiu sua trajetória sobre um
+                    alicerce incomum: a fusão entre rigor científico e sensibilidade estética.
+                </p>
+
+                <p class="about__text">
+                    Comprometida com resultados que elevam a autoestima sem apagar
+                    a individualidade, ela desenvolveu metodologias próprias que respeitam
+                    a anatomia única de cada paciente — porque para a Dra. Rogel, beleza
+                    é ciência aplicada com arte.
+                </p>
+
+                <ul class="about__credentials-list" role="list" aria-label="Formações e especializações">
+                    <li>
+                        <span class="about__check" aria-hidden="true">◆</span>
+                        Pós-Graduação em Fisioterapia Dermato-Funcional
+                    </li>
+                    <li>
+                        <span class="about__check" aria-hidden="true">◆</span>
+                        Especialização em Harmonização Orofacial
+                    </li>
+                    <li>
+                        <span class="about__check" aria-hidden="true">◆</span>
+                        Formação Internacional em Toxina Botulínica
+                    </li>
+                    <li>
+                        <span class="about__check" aria-hidden="true">◆</span>
+                        Membro da Sociedade Brasileira de Estética Avançada
+                    </li>
+                </ul>
+
+                <a href="https://wa.me/5511918322866?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta." class="btn btn--primary">
+                    <span>Agende Sua Consulta</span>
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ============================================================
+       SEÇÃO 5: DIFERENCIAIS (GRID DE BENEFÍCIOS)
+  ============================================================ -->
+    <section class="differentials" id="diferenciais" aria-labelledby="diff-heading">
+        <div class="differentials__container">
+
+            <div class="differentials__header reveal-up">
+                <span class="eyebrow">Nossos Pilares</span>
+                <h2 id="diff-heading">
+                    Por Que Escolher a<br /><em>Clínica Rogel Oliveira?</em>
+                </h2>
+                <p>Diferenciais que enaltecem sua beleza e garantem sua segurança.</p>
+            </div>
+
+            <div class="differentials__grid" role="list">
+
+                <article class="diff-card reveal-up" role="listitem">
+                    <div class="diff-card__icon" aria-hidden="true">
+                        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M24 8l4 8 9 1.3-6.5 6.3 1.5 8.9L24 28l-8 4.5 1.5-8.9L11 17.3l9-1.3z"
+                                stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3 class="diff-card__title">Experiência &<br />Especialização</h3>
+                    <p class="diff-card__text">
+                        Mais de 8 anos dedicados exclusivamente à estética avançada, com
+                        certificações nacionais e internacionais reconhecidas.
+                    </p>
+                </article>
+
+                <article class="diff-card reveal-up" role="listitem">
+                    <div class="diff-card__icon" aria-hidden="true">
+                        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="8" y="14" width="32" height="22" rx="3" stroke="currentColor" stroke-width="1.5" />
+                            <path d="M16 14V10a2 2 0 012-2h12a2 2 0 012 2v4" stroke="currentColor" stroke-width="1.5" />
+                            <circle cx="24" cy="25" r="4" stroke="currentColor" stroke-width="1.5" />
+                        </svg>
+                    </div>
+                    <h3 class="diff-card__title">Tecnologia<br />de Ponta</h3>
+                    <p class="diff-card__text">
+                        Equipamentos de última geração e protocolos respaldados pelas
+                        mais recentes pesquisas em dermatologia funcional.
+                    </p>
+                </article>
+
+                <article class="diff-card reveal-up" role="listitem">
+                    <div class="diff-card__icon" aria-hidden="true">
+                        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M24 10c-6 0-11 5-11 11 0 8 11 18 11 18s11-10 11-18c0-6-5-11-11-11z"
+                                stroke="currentColor" stroke-width="1.5" />
+                            <circle cx="24" cy="21" r="4" stroke="currentColor" stroke-width="1.5" />
+                        </svg>
+                    </div>
+                    <h3 class="diff-card__title">Atendimento<br />Personalizado</h3>
+                    <p class="diff-card__text">
+                        Cada paciente recebe um plano terapêutico exclusivo, desenvolvido
+                        em consulta detalhada e acompanhado em todas as etapas.
+                    </p>
+                </article>
+
+                <article class="diff-card reveal-up" role="listitem">
+                    <div class="diff-card__icon" aria-hidden="true">
+                        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="8" y="10" width="32" height="28" rx="4" stroke="currentColor" stroke-width="1.5" />
+                            <path d="M16 20h16M16 26h10" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3 class="diff-card__title">Ambiente<br />Sofisticado</h3>
+                    <p class="diff-card__text">
+                        Um espaço pensado para o seu conforto e privacidade, onde cada
+                        detalhe foi projetado para proporcionar serenidade e bem-estar.
+                    </p>
+                </article>
+
+            </div><!-- /differentials__grid -->
+
+            <div class="differentials__cta reveal-up">
+                <a href="https://wa.me/5511918322866?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta." class="btn btn--primary">Agende Sua Consulta</a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ============================================================
+       SEÇÃO 6: LOCALIZAÇÃO & FOOTER
+  ============================================================ -->
+    <footer class="footer" id="localizacao" role="contentinfo">
+
+        <!-- Área de localização -->
+        <div class="footer__location">
+            <div class="footer__location-container">
+
+                <div class="footer__location-header reveal-up">
+                    <span class="eyebrow">Venha Nos Visitar</span>
+                    <h2>Localização</h2>
+                </div>
+
+                <div class="footer__location-grid">
+
+                    <!-- MAPA — SUBSTITUIR -->
+                    <div class="footer__map reveal-up" aria-label="Mapa de localização da clínica">
+                        <!--
+              =====================================================
+              MAPA DO GOOGLE — SUBSTITUIR O SRC DO IFRAME:
+              1. Acesse: https://www.google.com/maps
+              2. Pesquise o endereço da clínica
+              3. Clique em "Compartilhar" > "Incorporar um mapa"
+              4. Copie o src do <iframe> gerado pelo Google
+              5. Cole o src abaixo substituindo o placeholder
+
+              Dica: Para estilo escuro (dark map), adicione o parâmetro
+              &style=feature:all|element:labels|visibility:on
+              ou use o Snazzy Maps com tema dark.
+              =====================================================
+            -->
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d914.0097155143026!2d-46.67484393043635!3d-23.602939169762028!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce51e3dcb05e0f%3A0x1fededa0523b160d!2sCl%C3%ADnica%20Rogel%20Oliveira!5e0!3m2!1spt-BR!2sbr!4v1779419719371!5m2!1spt-BR!2sbr"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade" title="Localização da Clínica Rogel Oliveira"
+                            aria-label="Mapa interativo com a localização da clínica"></iframe>
+                    </div>
+
+                    <!-- Informações de contato -->
+                    <div class="footer__contact reveal-up">
+                        <h3 class="footer__contact-title">Entre em Contato</h3>
+
+                        <!-- ENDEREÇO — SUBSTITUIR -->
+                        <address class="footer__address">
+                            <!--
+                ENDEREÇO — SUBSTITUIR pelo endereço real da clínica.
+                Exemplo: Rua das Flores, 123, Sala 45 — Bairro Centro
+                         Cidade — Estado, CEP 00000-000
+              -->
+                            <p class="footer__address-line">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                                    <path
+                                        d="M8 1.5C5.5 1.5 3.5 3.5 3.5 6c0 4 4.5 8.5 4.5 8.5s4.5-4.5 4.5-8.5C12.5 3.5 10.5 1.5 8 1.5z"
+                                        stroke="currentColor" stroke-width="1.2" />
+                                    <circle cx="8" cy="6" r="1.5" stroke="currentColor" stroke-width="1.2" />
+                                </svg>
+                                <!-- ↓ SUBSTITUIR ABAIXO PELO ENDEREÇO REAL -->
+                                Edif Work - R. Araguari, 817 - Conj 31 - Vila Uberabinha<br />
+                                São Paulo - SP, 04514-041
+                            </p>
+
+                            <!-- TELEFONE — SUBSTITUIR -->
+                            <p class="footer__address-line">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                                    <path
+                                        d="M3 2h3l1.5 3.5L6 7a8 8 0 004 4l1.5-1.5L15 11v3a1 1 0 01-1 1C6.3 14.5 1.5 9.7 1.5 4A1 1 0 012.5 3L3 2z"
+                                        stroke="currentColor" stroke-width="1.2" />
+                                </svg>
+                                <!-- ↓ SUBSTITUIR PELO TELEFONE REAL -->
+                                <a href="https://wa.me/5511918312866">(11) 91831-2866</a>
+                            </p>
+
+                            <!-- E-MAIL — SUBSTITUIR -->
+                            <p class="footer__address-line">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                                    <rect x="1.5" y="3.5" width="13" height="9" rx="1.5" stroke="currentColor"
+                                        stroke-width="1.2" />
+                                    <path d="M1.5 5.5l6.5 4 6.5-4" stroke="currentColor" stroke-width="1.2" />
+                                </svg>
+                                <!-- ↓ SUBSTITUIR PELO E-MAIL REAL -->
+                                <a
+                                    href="mailto:contato@clinicaRogelOliveira.com.br">contato@clinicaRogelOliveira.com.br</a>
+                            </p>
+
+                            <!-- HORÁRIO DE FUNCIONAMENTO -->
+                            <p class="footer__address-line footer__address-line--hours">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                                    <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.2" />
+                                    <path d="M8 5v3l2 2" stroke="currentColor" stroke-width="1.2"
+                                        stroke-linecap="round" />
+                                </svg>
+                                <!-- ↓ SUBSTITUIR PELOS HORÁRIOS REAIS -->
+                                Seg–Sex: [09h às 20h]<br />Sáb: [09h às 13h]
+                            </p>
+                        </address>
+
+                        <!-- BOTÃO WHATSAPP — SUBSTITUIR NÚMERO -->
+                        <!--
+              WHATSAPP — SUBSTITUIR:
+              Troque o número abaixo (5500000000000) pelo número real da clínica
+              com DDI (55) + DDD + número. Exemplo: 5582999998888
+            -->
+                        <a href="https://wa.me/5511918312866?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta."
+                            class="btn btn--whatsapp" target="_blank" rel="noopener noreferrer"
+                            aria-label="Agendar consulta pelo WhatsApp">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path
+                                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+                                <path
+                                    d="M12 0C5.373 0 0 5.373 0 12c0 2.124.558 4.118 1.534 5.847L.057 23.882l6.18-1.44A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.808 9.808 0 01-5.012-1.373l-.36-.214-3.666.854.876-3.573-.235-.369A9.788 9.788 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182c5.43 0 9.818 4.388 9.818 9.818 0 5.43-4.388 9.818-9.818 9.818z" />
+                            </svg>
+                            Falar no WhatsApp
+                        </a>
+
+                        <!-- Redes sociais -->
+                        <div class="footer__social" aria-label="Redes sociais">
+                            <!--
+                REDES SOCIAIS — SUBSTITUIR:
+                Troque os href pelos perfis reais da clínica no Instagram e Facebook
+              -->
+                            <a href="https://www.instagram.com/clinica.rogeloliveira?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                                target="_blank" rel="noopener noreferrer" class="footer__social-link"
+                                aria-label="Instagram da Clínica Rogel Oliveira">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5" aria-hidden="true">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" />
+                                    <circle cx="12" cy="12" r="4" />
+                                    <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" />
+                                </svg>
+                            </a>
+
+                        </div>
+                    </div><!-- /footer__contact -->
+
+                </div><!-- /footer__location-grid -->
+            </div>
+        </div>
+
+        <!-- Rodapé final -->
+        <div class="footer__bottom">
+            <div class="footer__bottom-container">
+                <!-- LOGO NO FOOTER -->
+                <img src="logo.png" alt="Clínica Rogel Oliveira" class="footer__logo" width="120" height="40"
+                    loading="lazy" />
+
+                <p class="footer__copyright">
+                    <!-- ↓ SUBSTITUIR ANO E NOME SE NECESSÁRIO -->
+                    &copy; <span id="footer-year"></span> Clínica Rogel Oliveira. Todos os direitos reservados.
+                </p>
+
+                <p class="footer__dev">
+                    <!-- ↓ SUBSTITUIR PELO SEU NOME/MARCA DE DESENVOLVEDOR -->
+                    Desenvolvido por <a href="#" target="_blank" rel="noopener">Fluxy Studio</a>
+                </p>
+            </div>
+        </div>
+
+    </footer>
+
+    <!-- Botão flutuante WhatsApp (fixo) -->
+    <!--
+    WHATSAPP FLUTUANTE — SUBSTITUIR NÚMERO:
+    Troque 5511918322866 pelo número real com DDI+DDD+número
+  -->
+    <a href="https://wa.me/5511918322866?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta." class="whatsapp-float"
+        target="_blank" rel="noopener noreferrer" aria-label="Falar pelo WhatsApp" title="Agendar pelo WhatsApp">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+            <path
+                d="M12 0C5.373 0 0 5.373 0 12c0 2.124.558 4.118 1.534 5.847L.057 23.882l6.18-1.44A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.808 9.808 0 01-5.012-1.373l-.36-.214-3.666.854.876-3.573-.235-.369A9.788 9.788 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182c5.43 0 9.818 4.388 9.818 9.818 0 5.43-4.388 9.818-9.818 9.818z" />
+        </svg>
+        <span class="whatsapp-float__pulse" aria-hidden="true"></span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
